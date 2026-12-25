@@ -1,0 +1,15 @@
+{
+  "name": "robotkong",
+  "description": "Plugins of Robotkong, the marketplace for tours by local guides.",
+  "owner": {
+    "name": "Robotkong",
+    "email": "info@robotkong.com"
+  },
+  "plugins": [
+    {
+      "name": "robotkong-tours",
+      "source": "./",
+      "description": "Find guided tours by city and date, see prices and places left, and book."
+    }
+  ]
+}

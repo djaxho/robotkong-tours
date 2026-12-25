@@ -1,0 +1,15 @@
+{
+  "name": "robotkong-tours",
+  "version": "1.0.0",
+  "description": "Find guided tours by city and date, see prices and places left, and book.",
+  "author": {
+    "name": "Robotkong",
+    "email": "info@robotkong.com",
+    "url": "https://www.robotkong.com"
+  },
+  "homepage": "https://www.robotkong.com/discover/ai-apps",
+  "keywords": ["tours", "travel", "walking tours", "booking"],
+  "license": "MIT",
+  "icon": "./.claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://www.robotkong.com/privacy"
+}

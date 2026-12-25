@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "robotkong-tours": {
+      "type": "http",
+      "url": "https://www.robotkong.com/mcp/guest"
+    }
+  }
+}
